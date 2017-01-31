@@ -34,7 +34,7 @@ Confirm that the ContosoUniversity Web Page appears.
 
 * Download (GIT) the source code for this repository
 
-Find 'Clone this wiki on this page.
+Find 'Clone this wiki' on this page.
 
 * Initiate a new instance of Visual Studio and Open Project 'WebDrvNavApp.sln'
 
