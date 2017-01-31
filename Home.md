@@ -10,4 +10,31 @@ The WebDriver Scripting project requires:
 * ASP.NET MVC Application Using Entity Framework Code First
 * Contents of this Repository
 
+## Installation Instructions
+
+* Download and Install 'Visual Studio 2015 Community edition' (free).
+
+https://www.visualstudio.com/vs/visual-studio-express/
+
+* Download 'ASP.NET MVC Application Using Entity Framework Code First'
+
+https://code.msdn.microsoft.com/ASPNET-MVC-Application-b01a9fe8
+
+* Follow the 'Getting Started' Instructions
+
+If you are using Visual Studio 2015, remember to change the connection string in the Web.config file so that the SQL Server instance name is MSSQLLocalDB instead of v11.0.
+
+`<connectionStrings>`
+   `<add name="SchoolContext" connectionString="Data Source=(LocalDb)\v11.0;Initial Catalog=ContosoUniversity2;Integrated Security=SSPI;" providerName="System.Data.SqlClient" />`
+`</connectionStrings>`
+
+* Follow the 'Running the Sample' Instructions
+
+Confirm that the ContosoUniversity Web Page appears.
+
+* Follow the 'Running the Sample' Instructions
+
+Confirm that the ContosoUniversity Web Page appears.
+
+
 
