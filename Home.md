@@ -32,9 +32,20 @@ If you are using Visual Studio 2015, remember to change the connection string in
 
 Confirm that the ContosoUniversity Web Page appears.
 
-* Follow the 'Running the Sample' Instructions
+* Download (GIT) the source code for this repository
 
-Confirm that the ContosoUniversity Web Page appears.
+Find 'Clone this wiki on this page.
+
+* Initiate a new instance of Visual Studio and Open Project 'WebDrvNavApp.sln'
+
+* Start the application (F5)
+
+* Confirm that the WebDrv Script window appears
+
+
+
+
+
 
 
 
