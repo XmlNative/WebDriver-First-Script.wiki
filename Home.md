@@ -32,9 +32,11 @@ If you are using Visual Studio 2015, remember to change the connection string in
 
 Confirm that the ContosoUniversity Web Page appears.
 
+![Contoso University](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/Contoso%20University%20URL.PNG)
+
 * Download (GIT) the source code for this repository
 
-Find 'Clone this wiki' on this page.
+From the Code Tab, Download and Extract the Zip File
 
 * Initiate a new instance of Visual Studio and Open Project 'WebDrvNavApp.sln'
 
@@ -42,10 +44,22 @@ Find 'Clone this wiki' on this page.
 
 * Confirm that the WebDrv Script window appears
 
+![WebDriver Script App](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/WebDrv%20Script.PNG)
 
+## Run Script Instructions
 
+* Open the 'NavBarTest' Script
 
+![Script Open](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/WebDrv%20Script%20Open.PNG)
 
+![Select NavBarTest](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/WebDrv%20Script%20Open%20NavBarTest.PNG)
 
+* Initialize WebDriver and 'Run All' Script Steps
 
+![WD Init - Run All](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/WebDrv%20Script%20Init%20Run%20All.PNG)
 
+* Observe the Script executing WebDriver commands and interacting with the Nav Bar
+
+![End Page](https://github.com/XmlNative/WebDriver-First-Script/blob/master/WebDrvNavApp/Images/Contoso%20University%20End%20Page.PNG)
+
+* Congratulations, you have a basic WebDriver test environment working!
